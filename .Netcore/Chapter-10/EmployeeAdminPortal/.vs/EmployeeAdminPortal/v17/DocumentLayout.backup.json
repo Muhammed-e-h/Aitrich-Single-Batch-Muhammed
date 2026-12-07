@@ -1,0 +1,251 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\employeeadminportal.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\employeeadminportal.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\model\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\model\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\model\\addemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\model\\addemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\model\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\model\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\migrations\\20251203114458_new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\migrations\\20251203114458_new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\employeeadminportal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\employeeadminportal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\migrations\\20250215062027_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\migrations\\20250215062027_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|f:\\aitrich\\asp.net-core-batch-29\\asp.net-core\\.netcore\\chapter-10\\employeeadminportal\\employeeadminportal\\migrations\\20241005100735_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B089F882-D585-48A9-8EE3-A804A88CD829}|EmployeeAdminPortal\\EmployeeAdminPortal.csproj|solutionrelative:employeeadminportal\\migrations\\20241005100735_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\Program.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Program.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T09:44:21.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\Controllers\\EmployeeController.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T10:11:02.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddEmployeeDto.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Model\\AddEmployeeDto.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\Model\\AddEmployeeDto.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Model\\AddEmployeeDto.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\Model\\AddEmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T10:20:28.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateEmployeeDto.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Model\\UpdateEmployeeDto.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\Model\\UpdateEmployeeDto.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Model\\UpdateEmployeeDto.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\Model\\UpdateEmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T10:32:46.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeAdminPortal.http",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\EmployeeAdminPortal.http",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\EmployeeAdminPortal.http",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\EmployeeAdminPortal.http",
+              "RelativeToolTip": "EmployeeAdminPortal\\EmployeeAdminPortal.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2024-10-09T07:22:15.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\appsettings.json",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\appsettings.json",
+              "RelativeToolTip": "EmployeeAdminPortal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-05T09:44:44.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\WeatherForecast.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\WeatherForecast.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T07:04:41.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T07:05:05.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T09:49:38.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Model\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\Model\\Entities\\Employee.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Model\\Entities\\Employee.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\Model\\Entities\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T09:47:48.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251203114458_new.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Migrations\\20251203114458_new.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\Migrations\\20251203114458_new.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Migrations\\20251203114458_new.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\Migrations\\20251203114458_new.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:45:00.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeAdminPortal.csproj",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\EmployeeAdminPortal.csproj",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\EmployeeAdminPortal.csproj",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\EmployeeAdminPortal.csproj",
+              "RelativeToolTip": "EmployeeAdminPortal\\EmployeeAdminPortal.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-01T06:25:14.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20241005100735_Initial.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Migrations\\20241005100735_Initial.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\Migrations\\20241005100735_Initial.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Migrations\\20241005100735_Initial.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\Migrations\\20241005100735_Initial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T10:07:36.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250215062027_Second.cs",
+              "DocumentMoniker": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Migrations\\20250215062027_Second.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminPortal\\Migrations\\20250215062027_Second.cs",
+              "ToolTip": "F:\\Aitrich\\Asp.net-core-Batch-29\\ASP.NET-CORE\\.NetCore\\Chapter-10\\EmployeeAdminPortal\\EmployeeAdminPortal\\Migrations\\20250215062027_Second.cs",
+              "RelativeToolTip": "EmployeeAdminPortal\\Migrations\\20250215062027_Second.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T06:20:28.317Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
