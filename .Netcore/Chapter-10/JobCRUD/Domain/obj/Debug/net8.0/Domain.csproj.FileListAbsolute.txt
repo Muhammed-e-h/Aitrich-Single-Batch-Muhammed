@@ -1,0 +1,57 @@
+D:\WebApi\JobCRUD\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\WebApi\JobCRUD\Domain\bin\Debug\net8.0\Domain.runtimeconfig.json
+D:\WebApi\JobCRUD\Domain\bin\Debug\net8.0\Domain.dll
+D:\WebApi\JobCRUD\Domain\bin\Debug\net8.0\Domain.pdb
+D:\WebApi\JobCRUD\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+D:\WebApi\JobCRUD\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\WebApi\JobCRUD\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\WebApi\JobCRUD\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\WebApi\JobCRUD\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\WebApi\JobCRUD\Domain\obj\Debug\net8.0\Domain.dll
+D:\WebApi\JobCRUD\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\WebApi\JobCRUD\Domain\obj\Debug\net8.0\Domain.pdb
+D:\WebApi\JobCRUD\Domain\obj\Debug\net8.0\Domain.genruntimeconfig.cache
+D:\WebApi\JobCRUD\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.runtimeconfig.json
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.sourcelink.json
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.genruntimeconfig.cache
+C:\Users\afraa\Desktop\Bootcamps\.NetCore-FS-15\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\ref\Domain.dll
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.deps.json
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.runtimeconfig.json
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.dll
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.pdb
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.dll
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\refint\Domain.dll
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.pdb
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.genruntimeconfig.cache
+E:\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\ref\Domain.dll
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.deps.json
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.runtimeconfig.json
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.dll
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\bin\Debug\net8.0\Domain.pdb
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.dll
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\refint\Domain.dll
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.pdb
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\Domain.genruntimeconfig.cache
+E:\MY REFERNCE\ASP.NET\C SHARP\Web ApI\Chapter 10\Activity\JobCRUD\Domain\obj\Debug\net8.0\ref\Domain.dll
